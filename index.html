@@ -11,8 +11,9 @@
   <meta property="og:title" content="Hoda Hashemi">
   <meta property="og:description" content="Hoda Hashemi, computational scientist: ocean dynamics, vortex and particle methods, GPU computing, and LLM systems for science. M.Sc. Computational Science, American University of Beirut.">
   <meta property="og:url" content="https://hoda-hashemi.github.io/academic/">
-  <link rel="icon" href="favicon.ico">
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="assets/style.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -26,6 +27,10 @@
         <a href="teaching.html">Teaching</a>
         <a href="cv.html">CV</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
     </div>
   </header>
 
@@ -60,23 +65,26 @@
         <li>Large language models, retrieval-augmented generation, and agentic systems for science and for Arabic</li>
       </ul>
 
-      <h2>Advisors</h2>
+      <h2>Projects &amp; advisors</h2>
       <table class="advisors">
-        <thead><tr><th>Advisor</th><th>Institution</th><th>Work</th></tr></thead>
+        <thead><tr><th>Project</th><th>Dates</th><th>Advisor</th></tr></thead>
         <tbody>
-          <tr><td>Prof. Issam Lakkis</td><td class="muted">AUB</td><td>M.Sc. research: particle-in-cell TRSWE on the sphere; MITgcm simulations of atmosphere&ndash;ocean dynamics</td></tr>
-          <tr><td>Prof. Amer Mouawad</td><td class="muted">AUB</td><td>Agentic LLM/RAG system for the MITgcm</td></tr>
-          <tr><td>Prof. Izzat El Hajj</td><td class="muted">AUB</td><td>GPU-parallel Needleman&ndash;Wunsch in CUDA</td></tr>
-          <tr><td>Prof. Samir Mustapha</td><td class="muted">AUB</td><td>XFEM crack propagation in wellbore cement</td></tr>
-          <tr><td>Prof. Nabil Nassif<br>Prof. Sophie Moufawad</td><td class="muted">AUB</td><td>Finite-element solution of the diffusion&ndash;convection equation</td></tr>
-          <tr><td>Prof. Maher Nouiehed</td><td class="muted">AUB</td><td>Sparsified sharpness-aware minimization; recommendation systems</td></tr>
-          <tr><td>Prof. Sara Najem</td><td class="muted">AUB</td><td>Inference of nonlinear dynamical systems; Turing patterns; quantum chaos</td></tr>
-          <tr><td>Prof. Miguel Alfonso Mendez</td><td class="muted">von Karman Institute for Fluid Dynamics</td><td>Inference of nonlinear dynamical systems</td></tr>
-          <tr><td>Prof. Jihad Touma</td><td class="muted">AUB</td><td>Tides and the spin&ndash;orbit interaction of Mercury</td></tr>
-          <tr><td>Prof. Leonid Klushin</td><td class="muted">AUB</td><td>Laser cooling, trapping, and Bose&ndash;Einstein condensation</td></tr>
-          <tr><td>Prof. Malek Tabbal</td><td class="muted">AUB</td><td>Pulsed laser deposition of crystalline material</td></tr>
-          <tr><td>Prof. Adam Landsberg</td><td class="muted">Pitzer College / Keck Science</td><td>Locating sharks with acoustic telemetry and hidden Markov models</td></tr>
-          <tr><td>Prof. Rainita Narender</td><td class="muted">Pitzer College</td><td>Universal healthcare and COVID-19 excess mortality</td></tr>
+          <tr><td><a class="ptitle" href="projects.html#agentic-mitgcm">An Agentic System for the MITgcm</a><span class="brief">LLM + RAG assistant that answers MITgcm documentation questions, edits model code, and runs simulations.</span></td><td class="date">Apr &ndash; May 2025</td><td class="adv"><span class="an">Prof. Amer Mouawad</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="research.html#mitgcm">Vortex Methods with the MITgcm: Reproducing <i>Atmosphere, Ocean and Climate Dynamics</i></a><span class="brief">M.Sc. research: MITgcm simulations of textbook atmosphere&ndash;ocean cases, verified with the Williamson test suite on the sphere.</span></td><td class="date">Aug 2024 &ndash; Aug 2026</td><td class="adv"><span class="an">Prof. Issam Lakkis</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#xfem-crack">Stationary 2D Crack Propagation in Wellbore Cement with ABAQUS and XFEM</a><span class="brief">XFEM and J-integral model of crack growth in wellbore cement, built in ABAQUS and scripted in Julia.</span></td><td class="date">Aug &ndash; Dec 2024</td><td class="adv"><span class="an">Prof. Samir Mustapha</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="research.html#pic-trswe">A Particle-in-Cell Model of the Thermal Rotating Shallow-Water Equations over the Sphere</a><span class="brief">M.Sc. research: a selective particle-in-cell scheme for thermal rotating shallow water on the sphere, extending QG vortex-in-cell methods.</span></td><td class="date">May 2024 &ndash; Aug 2026</td><td class="adv"><span class="an">Prof. Issam Lakkis</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#cuda-nw">Parallelizing the Needleman&ndash;Wunsch Algorithm on GPUs</a><span class="brief">Four progressively optimized CUDA kernels for Needleman&ndash;Wunsch, benchmarked against a CPU baseline.</span></td><td class="date">Mar &ndash; May 2024</td><td class="adv"><span class="an">Prof. Izzat El Hajj</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#t-membrane">The Diffusion&ndash;Convection Equation on a T-Shaped Membrane</a><span class="brief">Finite-element (Galerkin) and analytical solutions compared in FreeFem++ and MATLAB.</span></td><td class="date">Nov &ndash; Dec 2023</td><td class="adv"><span class="an">Prof. Nabil Nassif</span><span class="an">Prof. Sophie Moufawad</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#ssam">Making Sharpness-Aware Minimization Stronger: A Sparsified Perturbation Approach</a><span class="brief">Sparsified sharpness-aware minimization tested on CIFAR-10, CIFAR-100, and ImageNet-1K.</span></td><td class="date">Oct &ndash; Nov 2023</td><td class="adv"><span class="an">Prof. Maher Nouiehed</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#recommender">A Movie Recommendation System</a><span class="brief">Content-based versus collaborative filtering on real-world movie data.</span></td><td class="date">Aug &ndash; Sep 2023</td><td class="adv"><span class="an">Prof. Maher Nouiehed</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#inference">High-Dimensional Inference of Nonlinear Dynamical Systems</a><span class="brief">Data assimilation for the Van der Pol oscillator with adjoint-based BFGS and Bayesian optimization.</span></td><td class="date">Feb &ndash; May 2023</td><td class="adv"><span class="an">Prof. Sara Najem</span><span class="an">Prof. Miguel Alfonso Mendez</span><span class="inst">AUB / von Karman Institute</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#laser-cooling">Laser Cooling, Trapping, and Bose&ndash;Einstein Condensation: Principles and Experimental Insights</a><span class="brief">Review of Phillips&rsquo; laser cooling and trapping experiments and the signatures of Bose condensation.</span></td><td class="date">Feb &ndash; Mar 2023</td><td class="adv"><span class="an">Prof. Leonid Klushin</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#turing">Turing&rsquo;s Reaction&ndash;Diffusion Equations: Numerical and Analytical Stability</a><span class="brief">Stability and bifurcation analysis of pattern formation in Turing&rsquo;s reaction&ndash;diffusion system.</span></td><td class="date">Sep &ndash; Dec 2022</td><td class="adv"><span class="an">Prof. Sara Najem</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#mercury-tides">Assessing the Role of Tides in the Spin&ndash;Orbit Interaction of Mercury and the Sun</a><span class="brief">Tidal effects on spin&ndash;orbit resonance, from Goldreich, Wisdom, and Peale to exoplanetary systems.</span></td><td class="date">Aug &ndash; Oct 2022</td><td class="adv"><span class="an">Prof. Jihad Touma</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#quantum-chaos">Quantum Chaos in the Bunimovich Stadium</a><span class="brief">Wave-function evolution in a Bunimovich stadium potential as energy increases.</span></td><td class="date">Apr &ndash; May 2022</td><td class="adv"><span class="an">Prof. Sara Najem</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#pld">Pulsed Laser Deposition of Crystalline Material</a><span class="brief">The four stages of pulsed laser deposition with an MnO target under varying laser conditions.</span></td><td class="date">Mar &ndash; May 2022</td><td class="adv"><span class="an">Prof. Malek Tabbal</span><span class="inst">AUB</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#uhc-covid">Universal Healthcare and COVID-19 Mortality</a><span class="brief">Universal health coverage versus excess COVID-19 mortality in 2020, using t-tests and regression.</span></td><td class="date">Nov &ndash; Dec 2021</td><td class="adv"><span class="an">Prof. Rainita Narender</span><span class="inst">Pitzer College</span></td></tr>
+          <tr><td><a class="ptitle" href="projects.html#sharks">Locating Sharks Using Acoustic Telemetry</a><span class="brief">Hidden Markov models for tracking shark movements from acoustic telemetry data.</span></td><td class="date">Oct 2021 &ndash; Jan 2022</td><td class="adv"><span class="an">Prof. Adam Landsberg</span><span class="inst">Pitzer College / Keck Science</span></td></tr>
         </tbody>
       </table>
     </main>
@@ -88,5 +96,6 @@
       <span>Last updated December 2026</span>
     </div>
   </footer>
+  <script src="assets/theme.js"></script>
 </body>
 </html>
